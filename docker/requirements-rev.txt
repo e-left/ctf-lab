@@ -1,0 +1,3 @@
+angr==9.2.119
+z3-solver
+r2pipe

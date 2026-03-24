@@ -1,0 +1,36 @@
+services:
+  pwn:
+    image: ctf-pwn:latest
+    build:
+      context: .
+      dockerfile: docker/Dockerfile
+      target: pwn
+    volumes:
+      - ./workspace:/workspace
+    working_dir: /workspace
+    tty: true
+    stdin_open: true
+
+  web:
+    image: ctf-web:latest
+    build:
+      context: .
+      dockerfile: docker/Dockerfile
+      target: web
+    volumes:
+      - ./workspace:/workspace
+    working_dir: /workspace
+    tty: true
+    stdin_open: true
+
+  rev:
+    image: ctf-rev:latest
+    build:
+      context: .
+      dockerfile: docker/Dockerfile
+      target: rev
+    volumes:
+      - ./workspace:/workspace
+    working_dir: /workspace
+    tty: true
+    stdin_open: true

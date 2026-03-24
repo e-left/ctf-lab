@@ -1,0 +1,7 @@
+services:
+  pwn:
+    platform: linux/amd64
+  web:
+    platform: linux/amd64
+  rev:
+    platform: linux/amd64

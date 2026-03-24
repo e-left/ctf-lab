@@ -1,0 +1,19 @@
+{
+  "name": "ctf-lab-pwn",
+  "dockerComposeFile": [
+    "../compose.yaml"
+  ],
+  "service": "pwn",
+  "workspaceFolder": "/workspace",
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "ms-vscode-remote.remote-containers",
+        "ms-python.python",
+        "ms-python.vscode-pylance",
+        "ms-vscode.hexeditor"
+      ]
+    }
+  },
+  "remoteUser": "root"
+}
