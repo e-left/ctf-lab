@@ -12,16 +12,16 @@ COPY dotfiles/.gdbinit /root/.gdbinit
 
 RUN apt-get update && \
     apt-get install -y --no-install-recommends \
-      bash zsh tmux git curl wget ca-certificates file jq ripgrep unzip zip p7zip-full \
-      build-essential gcc g++ make pkg-config \
-      gdb gdbserver strace ltrace patchelf \
-      socat netcat-openbsd nmap tcpdump xxd binwalk \
-      qemu-user qemu-system \
-      python3 python3-pip python3-venv python3-dev \
-      ruby ruby-dev \
-      openjdk-17-jre \
-      radare2 \
-      vim nano less procps && \
+    bash zsh tmux git curl wget ca-certificates file jq ripgrep unzip zip p7zip-full \
+    build-essential gcc g++ make pkg-config cmake \
+    gdb gdbserver strace ltrace patchelf \
+    socat netcat-openbsd nmap tcpdump xxd binwalk \
+    qemu-user qemu-system \
+    python3 python3-pip python3-venv python3-dev \
+    ruby ruby-dev \
+    openjdk-21-jre-headless \
+    radare2 \
+    vim nano less procps && \
     python3 -m pip install --break-system-packages --no-cache-dir -r /tmp/requirements-base.txt && \
     apt-get clean && rm -rf /var/lib/apt/lists/* /tmp/requirements-base.txt
 

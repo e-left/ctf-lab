@@ -1,6 +1,6 @@
 services:
   pwn:
-    image: ctf-pwn:latest
+    image: ctf-pwn:arm64
     build:
       context: .
       dockerfile: docker/Dockerfile
@@ -12,7 +12,7 @@ services:
     stdin_open: true
 
   web:
-    image: ctf-web:latest
+    image: ctf-web:arm64
     build:
       context: .
       dockerfile: docker/Dockerfile
@@ -24,7 +24,7 @@ services:
     stdin_open: true
 
   rev:
-    image: ctf-rev:latest
+    image: ctf-rev:arm64
     build:
       context: .
       dockerfile: docker/Dockerfile

@@ -1,7 +1,12 @@
 services:
   pwn:
     platform: linux/amd64
+    image: ctf-pwn:amd64
+
   web:
     platform: linux/amd64
+    image: ctf-web:amd64
+
   rev:
     platform: linux/amd64
+    image: ctf-rev:amd64

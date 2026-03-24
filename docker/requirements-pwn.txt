@@ -2,4 +2,3 @@ pwntools==4.14.1
 ROPGadget
 capstone
 unicorn
-keystone-engine
